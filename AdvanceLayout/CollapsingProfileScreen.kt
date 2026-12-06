@@ -1,4 +1,3 @@
-package com.ranmasterapp.canva_preview
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandHorizontally
